@@ -6,16 +6,18 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
+    "check:engine": "tsx scripts/run-checks.ts",
     "build": "vite build"
   },
   "dependencies": {
+    "lucide-react": "^0.577.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "lucide-react": "^0.577.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
+    "tsx": "^4.20.6",
     "typescript": "~5.9.3",
     "vite": "^7.2.0"
   }
